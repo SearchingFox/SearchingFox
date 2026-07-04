@@ -1,4 +1,4 @@
-## Hi there, I'm Anton 👋
+## Hi there, I'm SearchingFox 👋
 Computer Science student
 
 - I'm intersted in
