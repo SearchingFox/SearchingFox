@@ -1,13 +1,10 @@
 ## Hi there, I'm SearchingFox 👋
-Computer Science student
-
-- I'm intersted in
+- I'm interested in
     - Formal Methods
+    - LEAN
     - Haskell
     - Rust
-- How to reach me:
-    - Telegram [@ookamias](https://t.me/ookamias)
-    - E-mail [SobolewAnt@gmail.com](mailto:SobolewAnt@gmail.com)
+- Telegram [@searchingfox](https://t.me/searchingfox)
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SearchingFox&theme=nord_dark)
 
@@ -15,14 +12,4 @@ Computer Science student
 
 [![codewars](https://www.codewars.com/users/SearchingFox/badges/micro)](https://www.codewars.com/users/SearchingFox)
 
-<!--
-![](https://komarev.com/ghpvc/?username=searchinfox)
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![](https://komarev.com/ghpvc/?username=SearchinFox)
